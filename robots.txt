@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://warm-paletas-6a20e6.netlify.app/sitemap.xml
